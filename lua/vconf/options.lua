@@ -22,7 +22,7 @@ vim.opt.shiftwidth = 4          -- tab转变宽度
 
 vim.cmd([[filetype on]])        -- filetype
 vim.cmd([[filetype plugin on]]) -- filetype插件
-vim.cmd([[filetype indent on]]) -- filetype对齐
+vim.cmd([[filetype indent off]])-- filetype对齐
 
 -- `indentexpr`为缩进源, 交给tree-sitter去设置
 -- 在输入时期望不用indentexpr缩进
